@@ -1,0 +1,10 @@
+{
+  "network": "sepolia",
+  "contractAddress": "0xC2123e1ce71003f59F06716288D89e934190135D",
+  "deployerAddress": "0x2470e98B6aF61eD82690a1D364f812d4d075AD20",
+  "initialSupply": "1000000000000000000000",
+  "transactionHash": "0x306b2c0beaea26829c01245958545c7623c92c3e37c705a49bcd7a9949aeb2c2",
+  "timestamp": "2025-10-17T11:07:15.543Z",
+  "gasUsed": "1321704",
+  "gasPrice": "0.00100002"
+}
